@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — Build it. Break it. Launch it.</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e2620;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    width: 1280px;
+    height: 720px;
+    max-width: 98vw;
+    max-height: 92vh;
+    background: #7ec8f2;
+    border: 4px solid #57493a;
+    border-radius: 8px;
+    cursor: crosshair;
+  }
+  #foot {
+    color: #e8dcc0;
+    font-size: 12px;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="foot">TUMBLEWORKS — a 2D physics sandbox &middot; an original game &middot; keyboard + mouse &middot; build, break, launch</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
